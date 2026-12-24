@@ -1,5 +1,5 @@
 # Real-data analysis; base R >= 4.1. Fixed artificial samples are archived inputs.
-LFR_PRIOR <- list(alpha=c(shape=1,rate=1.5),beta=c(shape=1,rate=1.5))
+LFR_PRIOR <- list(alpha=c(shape=1,rate=1.5),beta=c(shape=1,rate=1.5)) 
 LFR_FLAT <- list(alpha=c(shape=1,rate=0),beta=c(shape=1,rate=0))
 LFR_METHODS <- c('MLE','MPS','B_MCMC','B_IS')
 LFR_PARAMETERS <- c('alpha','beta','S','h')
